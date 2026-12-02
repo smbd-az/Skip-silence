@@ -119,9 +119,9 @@ Menu names can differ slightly between versions. If you can't find something, us
 ### Step 5: Quick test (about 3 minutes)
 
 1. **Close the video completely and open it again.** The player loads scripts each time it starts.
-2. Play a lecture at your usual speed. Tap the screen so the controls show.
+2. Play a video at your usual speed. Tap the screen so the controls show.
 3. Tap **Skip Silence**. You should see a pop-up message and a green **SKIP ON** label, which shrinks to a small green dot after a few seconds.
-4. Wait for a pause in the lecture. The dot should turn **amber** and show **SKIPPING Speeds**, then go back to green when the speaker talks again.
+4. Wait for a pause in the video. The dot should turn **amber** and show **SKIPPING Speeds**, then go back to green when the speaker talks again.
 5. Long-press the button. A pop-up confirms the new sensitivity.
 6. Tap once more to switch it OFF. A red **SKIP OFF** label shows briefly.
 
