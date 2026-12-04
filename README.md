@@ -46,8 +46,7 @@ Made for **REX Player** and **mpvRx**. Created and used on a Samsung Tab S7 FE f
 | File | What it does |
 |---|---|
 | `skipsilence.lua` | The script that does all the work. |
-| `skipsilence_button.xml` | A ready-made "Skip Silence" button you can import into the player. |
-| `skipsilence_button_with_look_preview.xml` | Optional. The same Skip Silence button plus a second "Pop-up Look" button for trying out the pop-up styles. |
+| `skipsilence_button_with_look_preview.xml` | The Skip Silence button plus a second "Pop-up Look" button for trying out the pop-up styles. |
 
 ---
 
@@ -69,7 +68,7 @@ Take your time with the first setup. It only has to be done once.
 
 Open each file in this repo on your phone or tablet and use the download icon at the top right of the file viewer. The files go to your **Downloads** folder.
 
-Please keep the names exactly as they are: `skipsilence.lua` and `skipsilence_button.xml` / `skipsilence_button_with_look_preview.xml`. If your browser added `.txt` at the end (for example `skipsilence.lua.txt`), rename the file and remove the extra `.txt`.
+Please keep the names exactly as they are: `skipsilence.lua` and `skipsilence_button_with_look_preview.xml`. If your browser added `.txt` at the end (for example `skipsilence.lua.txt`), rename the file and remove the extra `.txt`.
 
 ### Step 2: Put the script in a folder
 
@@ -77,7 +76,7 @@ Please keep the names exactly as they are: `skipsilence.lua` and `skipsilence_bu
 2. Create a folder named `mpv`.
 3. Inside it, create a folder named `scripts` (lowercase).
 4. Move `skipsilence.lua` into `mpv/scripts/`.
-5. lastly, Move `skipsilence_button.xml` / `skipsilence_button_with_look_preview.xml` into `mpv/`. (Which one you prefer)
+5. lastly, Move `skipsilence_button_with_look_preview.xml` into `mpv/`.
 
 ### Step 3: Set up your player
 
@@ -95,24 +94,18 @@ Please keep the names exactly as they are: `skipsilence.lua` and `skipsilence_bu
 3. Find the **Scripts (Lua / JS)** section. Can't see it? Use the search icon in Settings and type "scripts".
 4. Turn **Enable scripts** ON.
 5. Tap **Manage scripts** and tick `skipsilence.lua`.
-6. (Optional) Go to **Settings, then Player**, and check that **Action feedback pills** is ON. The script draws its own pop-ups by default, so this is only needed if you switch to the "native" pop-up look (see [Choosing a pop-up look](#choosing-a-pop-up-look-optional)). It also works as a backup.
+6. Go to **Settings, then Player**, and check that **Action feedback pills** is ON. The script draws its own pop-ups by default, so this is only needed if you switch to the "native" pop-up look (see [Choosing a pop-up look](#choosing-a-pop-up-look-optional)). It also works as a backup.
 
-Menu names can differ slightly between versions. If you can't find something, use the search icon in the player's Settings.
+Menu names can differ slightly between versions. If you can't find something, use the search icon in the player's Settings. (Noted here: I didn't use **mpvRx" much. So, I am not sure about its settings.)
 
 ### Step 4: Add the button
 
 1. In the same Advanced settings, open **Custom Lua Buttons** (REX Player) or **Custom buttons** (mpvRx).
 2. Choose **Import / Export**, then **Import**.
-3. Pick `skipsilence_button.xml` / `skipsilence_button_with_look_preview.xml` from your `mpv/` folder and import the button. (Which one you prefer)
-4. Check that a button called **Skip Silence** now appears in a slot on the **right side** (the first right-side slot). If you choose `skipsilence_button_with_look_preview.xml`, there will be two buttons. Import all.
+3. Pick `skipsilence_button_with_look_preview.xml` from your `mpv/` folder and import the button.
+4. Check that two buttons called **Skip Silence** and **Pop-up Look" now appears in a slot on the **right side** (the first right-side slot). Import both buttons to work it correctly.
 
 **Slot already taken?** The import screen warns you before replacing anything. You can also open the XML file in a text editor and change `slot="4"` to 5, 6 or 7 (slots 0 to 3 are on the left side).
-
-**Prefer to make the button by hand?** Use "Add button" and fill in:
-
-- Title: `Skip Silence`
-- Tap action: `mp.commandv("script-message", "skipsilence-toggle")`
-- Long-press action: `mp.commandv("script-message", "skipsilence-cycle")`
 
 **Where does the button appear?**
 
@@ -141,7 +134,7 @@ If all of that happened, you're done.
 | **Tap** the `Skip Silence` button | Turns Skip Silence ON or OFF |
 | **Long-press** the `Skip Silence` button | Cycles sensitivity: Gentle, Balanced, Aggressive, and back to Gentle |
 | **Long-press `Skip Silence` while OFF** | Turns it ON (so the button always does something) |
-| **Tap** `Pop-up look` button (If that was imported) | Changes the toasts visual formatting |
+| **Tap** `Pop-up Look` button | Changes the toasts visual formatting |
 
 ### The status light
 
@@ -180,13 +173,6 @@ The small messages that appear when you switch Skip Silence on or off, or change
 | `"smart"` | Checks how bright the picture is behind the pop-up. Dark glass with white text normally, and frosted-white glass with coloured text on bright video. |
 | `"capsule"` | A glass pill with a coloured dot (green = ON, red = OFF, amber = sensitivity or warnings) and a small 3-bar sensitivity meter. |
 | `"native"` | The player's own pop-up, exactly as it looked before. |
-
-### Try them out
-
-1. Import `skipsilence_button_with_look_preview.xml` the same way as the main button (see Step 4). It adds an extra button called **Pop-up Look** in the next right-side slot. If you already have the Skip Silence button, you can untick it on the import screen. If that slot is already used, change `slot="5"` in the XML file to another free number (6 or 7).
-2. Open a video and tap **Pop-up Look**. Each tap shows the next look and names it (for example "Look 3/5 - smart"). The order is glass, halo, smart, capsule, native.
-3. Found one you like? Open the script, set `toast_style` to that name (for example `toast_style = "capsule"`), save, and reopen the video. The preview button only changes the look until you close the video, so this step is what makes your choice permanent.
-4. Once you've chosen, you can delete the **Pop-up Look** button from the custom buttons screen.
 
 ### Fine-tune the look
 
@@ -311,7 +297,7 @@ Close the video completely and open it again. Scripts are loaded when the player
 
 ## Removing
 
-**Remove:** untick `skipsilence.lua` in the scripts list (or delete it from the folder) and delete the "Skip Silence" button in the custom buttons screen. If you imported the Pop-up Look button, delete that one too.
+**Remove:** untick `skipsilence.lua` in the scripts list (or delete it from the folder) and delete the "Skip Silence" button in the custom buttons screen. If you imported the "Pop-up Look" button, delete that one too.
 
 ---
 
