@@ -96,7 +96,7 @@ Please keep the names exactly as they are: `skipsilence.lua` and `skipsilence_bu
 5. Tap **Manage scripts** and tick `skipsilence.lua`.
 6. Go to **Settings, then Player**, and check that **Action feedback pills** is ON. The script draws its own pop-ups by default, so this is only needed if you switch to the "native" pop-up look (see [Choosing a pop-up look](#choosing-a-pop-up-look-optional)). It also works as a backup.
 
-Menu names can differ slightly between versions. If you can't find something, use the search icon in the player's Settings. (Noted here: I didn't use **mpvRx" much. So, I am not sure about its settings.)
+Menu names can differ slightly between versions. If you can't find something, use the search icon in the player's Settings. (Noted here: I didn't use **mpvRx** much. So, I am not sure about its settings.)
 
 ### Step 4: Add the button
 
