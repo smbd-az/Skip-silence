@@ -103,7 +103,7 @@ Menu names can differ slightly between versions. If you can't find something, us
 1. In the same Advanced settings, open **Custom Lua Buttons** (REX Player) or **Custom buttons** (mpvRx).
 2. Choose **Import / Export**, then **Import**.
 3. Pick `skipsilence_button_with_look_preview.xml` from your `mpv/` folder and import the button.
-4. Check that two buttons called **Skip Silence** and **Pop-up Look" now appears in a slot on the **right side** (the first right-side slot). Import both buttons to work it correctly.
+4. Check that two buttons called **Skip Silence** and **Pop-up Look** now appears in a slot on the **right side** (the first right-side slot). Import both buttons to work it correctly.
 
 **Slot already taken?** The import screen warns you before replacing anything. You can also open the XML file in a text editor and change `slot="4"` to 5, 6 or 7 (slots 0 to 3 are on the left side).
 
