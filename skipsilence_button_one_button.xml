@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customButtons>
+  <!--
+    ONE-BUTTON SETUP  -  Skip Silence
+
+    TO CHOOSE THE LOOK OF THE POP-UP MESSAGES:
+    change ONLY the number inside the quotes at the very end of the FIRST
+    command below (the one in the "content" line after "script language" line). Keep the quotes syntax intact.
+
+        "1"  =  Light          white frosted glass, text in your accent colour
+        "2"  =  Light detail   Light + status dot + colour-coded sensitivity bars
+        "3"  =  Dark detail    dark frosted glass + status dot + sensitivity bars
+        "4"  =  Halo           no box, white text in a soft dark glow
+        "5"  =  Dark           dark frosted glass, white text
+
+    Then save, import this file again and tap the button once.
+    (The long-press line needs no number: it uses the one from your last tap.)
+  -->
+  <button slot="4">
+    <id>skipsilence_btn</id>
+    <title>Skip Silence</title>
+    <enabled>true</enabled>
+    <scriptLanguage>LUA</scriptLanguage>
+    <content><![CDATA[mp.commandv("script-message", "skipsilence-toggle", "one-button", "1")]]></content>
+    <longPressContent><![CDATA[mp.commandv("script-message", "skipsilence-cycle", "one-button")]]></longPressContent>
+    <onStartup><![CDATA[]]></onStartup>
+  </button>
+</customButtons>
