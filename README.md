@@ -4,7 +4,7 @@ One-tap silence skipping for lecture videos on Android. This small script speeds
 
 Made for **REX Player** and **mpvRx**. Created and used on a Samsung Galaxy Tab S7 FE for class lectures watched at fast speeds. (For me, usually around 2.5x speed.)
 
-Update: From "REX Player v6.1.0" it supports auto "skip-silence" in their own internal settings. 
+**Update: From "REX Player v6.1.0" version, it supports auto "skip-silence" in their own internal settings.**
 
 ---
 
